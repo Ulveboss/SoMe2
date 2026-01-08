@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="main.js" defer></script>
+
+  <style>
+/* Account buttons */
+button.account-btn {
+    background: #1877f2;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
+    margin: 5px 5px 15px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+button.account-btn:hover {
+    background: #145dbf;
+    transform: translateY(-2px);
+}
+
+button.account-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+  body {
+    background: #e9ebee;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  #formSag {
+    max-width: 600px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  }
+
+  #formSag input[type="text"] {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+
+  #formSag input[type="file"] {
+    margin-bottom: 10px;
+  }
+
+  #formSag input[type="submit"] {
+    padding: 10px;
+    background: #1877f2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+  }
+
+  #formSag input[type="submit"]:hover {
+    background: #145dbf;
+  }
+
+  #feed {
+    max-width: 600px;
+    margin: 20px auto;
+    font-family: sans-serif;
+  }
+
+  .post-card {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: relative;
+  }
+
+  .post-card h3 {
+    margin: 0 0 8px 0;
+  }
+
+  .post-image {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 8px;
+  }
+
+  .like-button {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 10px;
+    background: #e4e6eb;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+  }
+
+  .like-button.liked {
+    background: #1877f2;
+    color: #fff;
+  }
+
+  .like-button span {
+    margin-left: 5px;
+  }
+</style>
+
+
+</head>
+<body> 
+    <button class="account-btn" onclick="changeAccount('Maffe')">Maffe</button>
+    <button class="account-btn" onclick="changeAccount('Emiliowag')">Emiliowag</button>
+    <button class="account-btn" onclick="changeAccount('GeorgGearløs')">GeorgGearløs</button>
+    <button class="account-btn" onclick="changeAccount('Stålanden')">Stålanden</button>
+    <form id="formSag">
+        <p id="selectedName">placeholder...</p>
+        <input type="text" id="textInput"> 
+        <input type="file" id="imageInput" accept="image/png"> 
+        <input type="submit" onclick="uploadPost()"> 
+    </form> 
+        
+    <div id="feed"></div> 
+</body>
+
+</html>
